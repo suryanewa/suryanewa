@@ -6,16 +6,9 @@ I love crafting digital experiences and visual identities with a strong aestheti
 
 Reach me via [email](mailto:surya@design.inc), or find me on [X](x.com/newascii), or [LinkedIn](linkedin.com/in/suryaewa).
 
-## [Visit My Portfolio](newa.sh)
-
-## GitHub Activity
+Check out my portfolio [here](newa.sh)
 
 <img src="https://raw.githubusercontent.com/suryanewa/suryanewa/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
-
-## What I'm Doing
-
-- Designing and building with agents - Exploring AI as a creative partner rather than a replacement
-- Creating more of what I want to see in the world, faster - Turning ideas into polished prototypes with less friction
 
 ## Connect
 
