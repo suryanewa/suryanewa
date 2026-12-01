@@ -6,7 +6,7 @@ I love crafting digital experiences and visual identities with a strong aestheti
 
 Reach me via [email](mailto:surya@design.inc), or find me on [X](x.com/newascii), or [LinkedIn](linkedin.com/in/suryaewa).
 
-## Visit My Portfolio
+## [Visit My Portfolio](newa.sh)
 
 ## GitHub Activity
 
