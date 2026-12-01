@@ -10,8 +10,6 @@ Check out my portfolio [here](newa.sh)
 
 <img src="https://raw.githubusercontent.com/suryanewa/suryanewa/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" />
 
-## Connect
-
 [![Follow on GitHub](https://img.shields.io/badge/-Follow%20on%20GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/suryanewa)
 [![CodePen](https://img.shields.io/badge/-CodePen-000000?style=flat-square&logo=codepen&logoColor=white)](http://codepen.io/suryanewa)
 [![Substack](https://img.shields.io/badge/-Substack-FF6719?style=flat-square&logo=substack&logoColor=white)](https://suryanewa.substack.com)
