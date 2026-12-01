@@ -1,4 +1,4 @@
-## Hey, I'm Surya, a Design Engineer at design.inc.
+Hey, I'm Surya, a Design Engineer at design.inc.
 
 I grew up in Chicago and now live in New York. I’m also the Design Lead for New York Startup Week and on the GTM team at Rho.
 
@@ -6,9 +6,7 @@ I love crafting digital experiences and visual identities with a strong aestheti
 
 Reach me via [email](mailto:surya@design.inc), or find me on [X](x.com/newascii), or [LinkedIn](linkedin.com/in/suryaewa).
 
-## Portfolio
-
-[newa.sh](https://newa.sh)
+## Visit My Portfolio
 
 ## GitHub Activity
 
