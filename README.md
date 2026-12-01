@@ -1,6 +1,6 @@
 Hey, I'm Surya, a Design Engineer at design.inc.
 
-I grew up in Chicago and now live in New York. I’m also the Design Lead for New York Startup Week and on the GTM team at Rho.
+I grew up in Chicago and now live in New York. I’m also the Design Lead for New York Startup Week.
 
 I love crafting digital experiences and visual identities with a strong aesthetic point of view, thoughtfully considered down to the most minute details.
 
